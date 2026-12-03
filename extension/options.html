@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Job Swipe Apply</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;width:420px;margin:0;padding:16px;background:#fff8e1;color:#1b1b1b}
+h1{font-size:1.1rem;margin:0 0 10px}
+label{display:block;margin:8px 0;font-weight:600;font-size:.85rem}
+input,select{width:100%;padding:7px 10px;border:3px solid #1b1b1b;border-radius:12px;font:inherit;background:#fff;margin-top:3px}
+button{border:3px solid #1b1b1b;border-radius:999px;background:#6bdc8b;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 #1b1b1b;margin-top:10px}
+.note{font-size:.78rem;color:#555;margin:6px 0}
+#msg{font-weight:600;margin-left:8px}
+</style></head><body>
+<h1>Job Swipe Apply — профиль</h1>
+<label>Имя и фамилия<input id="name" placeholder="Valentin Abasov"></label>
+<label>Email<input id="email" type="email"></label>
+<label>Телефон (необязательно)<input id="phone"></label>
+<label>Город / страна<input id="location" placeholder="Vietnam"></label>
+<label>LinkedIn<input id="linkedin"></label>
+<label>GitHub<input id="github"></label>
+<label>Портфолио / сайт<input id="portfolio"></label>
+<label>Резюме (PDF, до 4 МБ)<input id="cv" type="file" accept=".pdf,.doc,.docx"></label>
+<p class="note" id="cvinfo"></p>
+<label>Режим
+  <select id="mode"><option value="fill">Только заполнить, отправляю сам</option><option value="auto">Заполнить и отправить с отсчётом</option></select>
+</label>
+<label>Отсчёт перед отправкой, секунд<input id="countdown" type="number" min="3" max="60" value="10"></label>
+<label>Лимит откликов в день<input id="cap" type="number" min="1" max="50" value="15"></label>
+<p class="note">Данные хранятся только в этом браузере. Расширение стоит на капче, на вопросах про разрешение на работу/визу и на незаполненных обязательных полях.</p>
+<button id="save">Сохранить</button><span id="msg"></span>
+<script src="options.js"></script></body></html>

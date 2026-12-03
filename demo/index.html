@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Swipe demo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#ffd23f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1><span>J</span><span>o</span><span>b</span> <span>S</span><span>w</span><span>i</span><span>p</span><span>e</span> 🎈</h1>
+    <div class="tools">
+      <button id="reset" class="plain" title="Clear demo progress">Reset demo</button>
+      <button id="gear" class="plain" title="Letter settings">Settings</button>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="swipe" class="on">Feed</button>
+    <button data-tab="queued">Queue <span id="c-queued"></span></button>
+    <button data-tab="saved">Later <span id="c-saved"></span></button>
+    <button data-tab="sent">Sent <span id="c-sent"></span></button>
+  </nav>
+  <p id="status" class="note" role="status">DEMO · 45 real public postings from RemoteOK, We Work Remotely, Himalayas and others. Nothing is sent anywhere.</p>
+</header>
+<details id="filters">
+  <summary>Filters</summary>
+  <div class="fgrid">
+    <label>Min score <b id="minv">30</b><input id="min" type="range" min="0" max="80" value="30"></label>
+    <select id="role"><option value="">All roles</option><option value="vibe">Vibe coding</option><option value="basic">No experience / logic</option><option value="va">Virtual assistant</option><option value="cool">Interesting</option></select>
+    <select id="sort"><option value="score">By score</option><option value="pay">By pay</option></select>
+  </div>
+</details>
+<main>
+  <div id="swipe">
+    <div id="stack"></div>
+    <div id="actions">
+      <button id="b-skip" title="←">✖ Skip</button>
+      <button id="b-later" title="↑">⭐ Later</button>
+      <button id="b-queue" title="→">✔ Take it!</button>
+    </div>
+    <p class="note">← skip · ↑ later · → queue · Z undo. Or drag the card.</p>
+  </div>
+  <div id="list" hidden></div>
+</main>
+<dialog id="dlg">
+  <h3 id="d-sub"></h3>
+  <textarea id="d-body" rows="12"></textarea>
+  <div class="row">
+    <button id="d-copy">Copy</button>
+    <a id="d-open" target="_blank" rel="noopener noreferrer">Open posting</a>
+    <button id="d-close" class="plain">Close</button>
+  </div>
+  <p class="note">Letters are never sent automatically: copy it and apply on the posting's own site.</p>
+</dialog>
+<dialog id="set">
+  <h3>Letter settings</h3>
+  <label>Name<input id="s-name" placeholder="How to sign letters"></label>
+  <label>Portfolio link<input id="s-link" placeholder="https://"></label>
+  <div class="row"><button id="s-save">Save</button><button id="s-close" class="plain">Close</button></div>
+</dialog>
+<script src="jobs-demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

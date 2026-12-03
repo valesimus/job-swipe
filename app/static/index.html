@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Swipe</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#ffd23f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1><span>J</span><span>o</span><span>b</span> <span>S</span><span>w</span><span>i</span><span>p</span><span>e</span> 🎈</h1>
+    <div class="tools">
+      <button id="refresh" class="plain" title="Перечитать данные после update.cmd">Обновить</button>
+      <button id="fb" class="plain" title="Facebook, рынок США">Facebook</button>
+      <button id="gear" class="plain" title="Настройки">Настройки</button>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="swipe" class="on">Лента</button>
+    <button data-tab="queued">Очередь <span id="c-queued"></span></button>
+    <button data-tab="saved">Позже <span id="c-saved"></span></button>
+    <button data-tab="sent">Отправлено <span id="c-sent"></span></button>
+    <button data-tab="recruiters">Рекрутёры</button>
+    <button data-tab="bot">Бот</button>
+  </nav>
+  <p id="status" class="note" role="status"></p>
+</header>
+
+<details id="filters">
+  <summary>Фильтры</summary>
+  <div class="fgrid">
+    <label>Мин. балл <b id="minv">30</b><input id="min" type="range" min="0" max="80" value="30"></label>
+    <select id="role">
+      <option value="">Все роли</option><option value="vibe">Вайбкодер</option>
+      <option value="basic">Без знаний / логика</option><option value="va">VA</option><option value="cool">Интересное</option>
+    </select>
+    <select id="market"><option value="">Любой рынок</option><option value="us">Рынок США</option></select>
+    <select id="sort"><option value="score">По баллу</option><option value="pay">По зарплате</option></select>
+  </div>
+</details>
+
+<main>
+  <div id="swipe">
+    <div id="stack"></div>
+    <div id="actions">
+      <button id="b-skip" title="←">✖ Мимо</button>
+      <button id="b-later" title="↑">⭐ Позже</button>
+      <button id="b-queue" title="→">✔ Беру!</button>
+    </div>
+    <p class="note">← пропустить · ↑ позже · → в очередь · Z вернуть</p>
+  </div>
+  <div id="list" hidden></div>
+</main>
+
+<dialog id="dlg">
+  <h3 id="d-sub"></h3>
+  <textarea id="d-body" rows="12"></textarea>
+  <p class="note" id="d-cv"></p>
+  <div class="row">
+    <button id="d-copy">Копировать</button>
+    <a id="d-open" target="_blank" rel="noopener noreferrer">Открыть вакансию</a>
+    <button id="d-close" class="plain">Закрыть</button>
+  </div>
+  <p class="note">Письмо не отправляется само: копируй и отправляй с сайта вакансии.</p>
+</dialog>
+<dialog id="fbd">
+  <h3>Facebook — рынок США</h3>
+  <p class="note">Ссылки открывают поиск в твоём аккаунте. Автоматический сбор постов — файл fb.cmd.</p>
+  <div id="fb-links"></div>
+  <div class="row"><button id="fb-close" class="plain">Закрыть</button></div>
+</dialog>
+<dialog id="set">
+  <h3>Настройки писем</h3>
+  <label>Имя<input id="s-name" placeholder="Как подписывать письма"></label>
+  <label>Ссылка на портфолио<input id="s-link" placeholder="https://"></label>
+  <label class="chk"><input type="checkbox" id="s-open"> При «Беру!» сразу открывать страницу отклика (дальше работает расширение)</label>
+  <div class="row"><button id="s-save">Сохранить</button><button id="s-close" class="plain">Закрыть</button></div>
+</dialog>
+<script>window.JS_TOKEN="";</script>
+<script src="jobs.js"></script>
+<script src="recruiters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

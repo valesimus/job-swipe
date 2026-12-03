@@ -1,0 +1,28 @@
+// Рекрутёры и платформы, где можно оставить свой профиль. checked=true — адрес/условия видели в поиске 2026-11-12/27;
+// false — из общих знаний, проверь сайт перед заявкой. Заявки отправляет человек сам (аккаунты и формы — на нём).
+window.RECRUITERS = [
+  { name: "micro1", url: "https://www.micro1.ai", kind: "basic", checked: false, note: "AI-рекрутер: проходишь интервью с ИИ, потом проекты по разметке/оценке; роли встречаются в нашей выдаче." },
+  { name: "Mercor", url: "https://mercor.com", kind: "basic", checked: false, note: "Платформа AI-проектов (оценка, эксперты). Часто просит узкую экспертизу, для новичка выбирай «generalist»." },
+  { name: "Outlier (Scale AI)", url: "https://outlier.ai", kind: "basic", checked: false, note: "Разметка и оценка ответов ИИ; задания логические, оплата почасовая." },
+  { name: "DataAnnotation", url: "https://www.dataannotation.tech", kind: "basic", checked: false, note: "Работа с данными для ИИ, вступительный тест, потом задания." },
+  { name: "Invisible Technologies", url: "https://invisible.co", kind: "basic", checked: false, note: "AI-обучение и операции, удалённые проекты; вакансии подтянуты в ленту через Greenhouse." },
+  { name: "Appen", url: "https://appen.com", kind: "basic", checked: false, note: "Оценка и разметка данных, много проектов без опыта; вакансии в ленте через Greenhouse." },
+  { name: "Labelbox", url: "https://labelbox.com", kind: "basic", checked: false, note: "Платформа разметки, нанимает AI-тренеров; вакансии в ленте." },
+  { name: "Turing", url: "https://www.turing.com", kind: "vibe", checked: false, note: "Подбор разработчиков; для джуна высокий отсев, но есть AI-проекты." },
+  { name: "Arc.dev", url: "https://arc.dev/remote-jobs", kind: "vibe", checked: true, note: "Есть part-time «AI-native vibe coder» для EMEA/APAC." },
+  { name: "Toptal", url: "https://www.toptal.com/talent/apply", kind: "vibe", checked: false, note: "Только сильные; для начала не цель." },
+  { name: "Andela", url: "https://www.andela.com", kind: "vibe", checked: false, note: "Разработчики на долгие контракты, в основном mid/senior." },
+  { name: "Lemon.io", url: "https://lemon.io", kind: "vibe", checked: false, note: "Подбор разработчиков для стартапов (США/Европа), строгий отбор." },
+  { name: "Braintrust", url: "https://www.usebraintrust.com", kind: "vibe", checked: false, note: "Сеть фрилансеров без комиссии для талантов; проекты от компаний." },
+  { name: "Crossover", url: "https://www.crossover.com", kind: "va", checked: false, note: "Удалённые роли, много ассистентских и операционных; тесты на навыки." },
+  { name: "Jobgether", url: "https://jobgether.com/remote-jobs/vietnam/virtual-assistant", kind: "va", checked: true, note: "Агрегатор, отдельный список VA для Вьетнама." },
+  { name: "Belay", url: "https://belaysolutions.com", kind: "va", checked: true, note: "VA и бухгалтерия, США; часто просят жить в США — проверь условия." },
+  { name: "Time Etc", url: "https://www.timeetc.com", kind: "va", checked: true, note: "VA-компания с гибким графиком." },
+  { name: "Connect-VA", url: "https://www.connect-va.com", kind: "va", checked: true, note: "Клиенты из США нанимают VA из Вьетнама: почта, лиды, ввод данных." },
+  { name: "Remote Resources", url: "https://www.remoteresources.com", kind: "va", checked: true, note: "Агентство: VA, ввод данных, админ-роли." },
+  { name: "Emerhub", url: "https://emerhub.com", kind: "va", checked: true, note: "Подбор VA в странах Юго-Восточной Азии." },
+  { name: "Upwork", url: "https://www.upwork.com", kind: "va", checked: true, note: "Фриланс: VA и «сделаю бота/автоматизацию»; нужен профиль и первые отзывы." },
+  { name: "Fiverr", url: "https://www.fiverr.com", kind: "va", checked: true, note: "Фриланс-услуги (гиги); есть отдельный навык про Fiverr у тебя в Claude." },
+  { name: "Wellfound", url: "https://wellfound.com", kind: "cool", checked: false, note: "Стартапы напрямую, много «интересных» ролей и помощников основателя." },
+  { name: "YC Work at a Startup", url: "https://www.workatastartup.com", kind: "cool", checked: false, note: "Вакансии стартапов YC, можно подать без диплома." },
+];

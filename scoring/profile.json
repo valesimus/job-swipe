@@ -1,0 +1,44 @@
+{
+  "roles": {
+    "vibe": {
+      "vibe cod": 12, "vibecod": 12, "ai-assisted": 10, "ai assisted": 10, "prompt engineer": 10,
+      "llm": 8, "claude": 8, "cursor": 6, "copilot": 5, "chatgpt": 5, "openai": 4, "ai agent": 8,
+      "automation": 7, "no-code": 7, "no code": 7, "low-code": 5, "zapier": 6, "make.com": 6, "n8n": 7,
+      "chatbot": 6, "telegram": 6, "bot": 4, "python": 4, "javascript": 4, "svelte": 3, "node": 3,
+      "web developer": 4, "full stack": 3, "prototype": 4, "ai engineer": 6, "junior developer": 8,
+      "junior software": 8, "webflow": 5, "wordpress": 4, "shopify": 4
+    },
+    "basic": {
+      "data annotation": 12, "annotator": 12, "ai trainer": 12, "ai tutor": 10, "rater": 9, "evaluator": 8,
+      "labeling": 8, "labelling": 8, "qa tester": 9, "tester": 5, "content moderator": 7, "moderator": 5,
+      "transcription": 6, "no experience": 8, "will train": 8, "training provided": 8, "we will train": 8,
+      "logic": 5, "reasoning": 5, "data collection": 6, "survey": 4, "search engine evaluator": 10,
+      "generalist": 5, "prompt writer": 8, "red team": 6
+    },
+    "va": {
+      "virtual assistant": 14, "executive assistant": 10, "administrative": 8, "admin assistant": 10,
+      "data entry": 10, "customer support": 7, "customer service": 7, "inbox": 6, "scheduling": 5,
+      "research assistant": 9, "lead generation": 6, "email management": 7, "social media": 4,
+      "operations assistant": 8, "personal assistant": 10, "calendar management": 6
+    },
+    "cool": {
+      "founder's associate": 12, "founders associate": 12, "chief of staff": 8, "startup generalist": 10,
+      "game": 5, "creative technologist": 10, "ai researcher": 6, "community manager": 5,
+      "growth hacker": 6, "growth": 3, "creator": 4, "storytelling": 4, "ai product": 6, "special projects": 8
+    }
+  },
+  "entry_positive": ["junior", "entry level", "entry-level", "intern", "internship", "trainee",
+                     "no experience", "will train", "training provided", "part-time", "part time",
+                     "assistant", "apprentice", "contract", "freelance"],
+  "title_negative": ["senior", "sr.", "staff", "principal", "lead ", "head of", "director", "manager",
+                     "architect", "vp ", "chief", "mid-level", "mid level"],
+  "desc_negative": ["security clearance", "must be located in the us", "us citizen", "must reside in",
+                    "w-2", "relocation required", "must be authorized to work in the united states",
+                    "green card"],
+  "location_good": ["worldwide", "anywhere", "global", "apac", "asia", "vietnam", "southeast asia",
+                    "any location", "remote - worldwide", "international"],
+  "location_bad": ["usa only", "us only", "united states only", "us-based", "u.s. only", "canada only",
+                   "uk only", "europe only", "eu only", "emea only", "north america", "latam only",
+                   "united states", "usa", "germany", "france"],
+  "min_pay_usd_month": 200
+}

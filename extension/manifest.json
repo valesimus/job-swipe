@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Job Swipe Apply",
+  "version": "0.1.0",
+  "description": "Заполняет форму отклика после «Беру!» в Job Swipe и отправляет с обратным отсчётом. Работает только в твоём браузере.",
+  "permissions": ["storage"],
+  "options_page": "options.html",
+  "content_scripts": [
+    {"matches": ["https://*/*"], "js": ["content.js"], "run_at": "document_idle", "all_frames": false}
+  ],
+  "action": {"default_title": "Job Swipe Apply", "default_popup": "options.html"}
+}
